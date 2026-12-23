@@ -1,0 +1,6 @@
+Django>=5.1,<6.0
+black>=24.0
+pylint>=3.3
+pylint-django>=2.6
+pytest>=8.0
+pytest-django>=4.9
